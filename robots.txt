@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
-# Directives for Search Engines
+# Directives for Search Engines & AI Crawlers
 Sitemap: https://www.inshootshahr.tj/sitemap.xml
 Host: https://www.inshootshahr.tj
+# LLM Guide: https://www.inshootshahr.tj/llms.txt

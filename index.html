@@ -12,7 +12,7 @@
 <meta name="author" content="ООО МУОСИРСОЗ">
 <link rel="canonical" href="https://www.inshootshahr.tj/">
 <link rel="alternate" hreflang="ru" href="https://www.inshootshahr.tj/">
-<link rel="alternate" hreflang="tg" href="https://www.inshootshahr.tj/">
+<link rel="alternate" hreflang="tg" href="https://www.inshootshahr.tj/?lang=tg">
 <link rel="alternate" hreflang="x-default" href="https://www.inshootshahr.tj/">
 
 <!-- Geo Tags (Dushanbe, Tajikistan) -->
@@ -94,8 +94,16 @@
         "longitude": 68.7845
       },
       "telephone": "+992988657000",
-      "priceRange": ",000 / м²",
+      "priceRange": "$1 000 / м²",
+      "hasMap": "https://maps.google.com/?q=38.5412,68.7845",
       "numberOfBedrooms": [1, 2, 3, 4, 5],
+      "makesOffer": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": "49000",
+        "highPrice": "230100",
+        "offerCount": "16"
+      },
       "amenityFeature": [
         {"@type": "LocationFeatureSpecification", "name": "Подземный двухуровневый охраняемый паркинг", "value": true},
         {"@type": "LocationFeatureSpecification", "name": "Приватный двор-парк без машин", "value": true},
@@ -148,7 +156,7 @@
           "name": "Каковы цены за квадратный метр и условия рассрочки?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Стоимость квартир от застройщика — от  000 за м². Действует беспроцентная рассрочка напрямую от застройщика на срок от 6 до 24 месяцев с первоначальным взносом от 50%. При единовременной 100% оплате действует скидка 10%."
+            "text": "Стоимость квартир от застройщика — от $1 000 за м². Действует беспроцентная рассрочка напрямую от застройщика на срок от 6 до 24 месяцев с первоначальным взносом от 50%. При единовременной 100% оплате действует скидка 10%."
           }
         },
         {
@@ -1163,6 +1171,17 @@ dialog.plans::backdrop{background:var(--ink)}
   .sp-city{font-size:1.4rem}
   .sp-card{min-height:11.5rem;padding:1.1rem}
 }
+
+/* ---------- FAQ accordion ---------- */
+.faq{margin-top:clamp(3.5rem,7vw,5.5rem);padding-top:clamp(2.5rem,5vw,4rem);border-top:1px solid var(--line)}
+.faq-list{margin-top:2rem;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:1.35rem 0;cursor:pointer;font-size:clamp(1rem,1.35vw,1.18rem);font-weight:400;color:var(--cream);transition:color .3s var(--ease)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:none;font-size:1.35rem;font-weight:300;color:var(--sand);transition:transform .3s var(--ease)}
+.faq-item[open] summary{color:var(--sand)}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item p{color:var(--mute);font-size:.94rem;line-height:1.7;max-width:52rem;padding-bottom:1.4rem}
 </style>
 </head>
 <body>
@@ -1181,7 +1200,7 @@ dialog.plans::backdrop{background:var(--ink)}
     <div id="spMain">
       <div class="sp-head">
         <div class="kicker" data-i18n="sp_kicker">Выберите город</div>
-        <h1 class="sp-title" id="spTitle" data-i18n="sp_title">Архитектура <span class="serif">нового уровня</span></h1>
+        <h2 class="sp-title" id="spTitle" data-i18n="sp_title">Архитектура <span class="serif">нового уровня</span></h2>
       </div>
       <div class="sp-grid">
         <button type="button" class="sp-card" id="btnCityDushanbe">
@@ -1522,6 +1541,29 @@ dialog.plans::backdrop{background:var(--ink)}
       <p class="note" data-i18n="c_note">Расчёт предварительный. Точную стоимость конкретной квартиры уточняйте в отделе продаж.</p>
     </div>
   </div>
+
+  <div class="faq rv" id="faq">
+    <div class="kicker" data-i18n="faq_k">Частые вопросы</div>
+    <h2 class="h2" style="margin-top:.8rem;font-size:clamp(1.6rem,3.6vw,3rem)" data-i18n="faq_h">Вопросы <span class="serif">о Modern Towers</span></h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary data-i18n="faq_q1">Где расположен жилой комплекс Modern Towers в Душанбе?</summary>
+        <p data-i18n="faq_a1">Комплекс расположен в престижной локации Душанбе на проспекте Негмата Карабаева, 36 (район Равшангарон) с удобным прямым выездом на главные магистрали города.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq_q2">Каковы цены за квадратный метр и условия рассрочки?</summary>
+        <p data-i18n="faq_a2">Стоимость квартир от застройщика ООО «Муосирсоз» — от $1 000 за м². Действует беспроцентная рассрочка напрямую от застройщика на срок от 6 до 24 месяцев с первоначальным взносом от 50%. При единовременной 100% оплате действует скидка 10%.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq_q3">Какие планировки квартир доступны в комплексе?</summary>
+        <p data-i18n="faq_a3">В комплексе из 4 башен (20–22 этажа) представлены 1-, 2-, 3- и 5-комнатные квартиры площадью от 49 до 230 м² с панорамными эркерами, а также видовые пентхаусы на 21 этаже с открытыми террасами.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq_q4">Каковы ключевые инженерные преимущества комплекса?</summary>
+        <p data-i18n="faq_a4">Собственные солнечные батареи на крышах всех 4 башен, резервные генераторы для бесперебойной работы лифтов и насосов, монолитный каркас с сейсмостойкостью 9 баллов, закрытый двор без машин и двухуровневый подземный паркинг.</p>
+      </details>
+    </div>
+  </div>
 </section>
 
 <!-- CONTACTS -->
@@ -1639,7 +1681,16 @@ city_cur:"Душанбе",city_change:"Шаҳр: Душанбе (иваз кар
 sp_kicker:"Интихоби шаҳр",sp_title:"Меъмории <span class=\"serif\">насли нав</span>",
 sp_du_name:"Душанбе",sp_kh_name:"Хуҷанд",
 sp_st_k:"ш. Хуҷанд · Иншоот Шаҳр",sp_st_h:"Сомонаи лоиҳа <span class=\"serif\">омода шуда истодааст</span>",sp_st_p:"Намояндагии рақамии маҳаллаи истиқоматӣ дар шаҳри Хуҷанд барои оғоз дар зердомени алоҳида омода мешавад. Ҳоло шумо метавонед мустақиман аз шуъбаи фурӯш машварат гиред ё лоиҳаи моро дар Душанбе бубинед.",
-sp_st_du:"Дидани лоиҳа дар Душанбе",sp_st_wa:"Машварат дар WhatsApp (Хуҷанд)",sp_st_back:"← Бозгашт ба интихоби шаҳр"
+sp_st_du:"Дидани лоиҳа дар Душанбе",sp_st_wa:"Машварат дар WhatsApp (Хуҷанд)",sp_st_back:"← Бозгашт ба интихоби шаҳр",
+faq_k:"Саволҳои маъмул",faq_h:"Саволҳо <span class=\"serif\">дар бораи Modern Towers</span>",
+faq_q1:"Маҷмааи истиқоматии Modern Towers дар куҷои Душанбе ҷойгир аст?",
+faq_a1:"Маҷмаа дар мавқеи бонуфузи Душанбе, хиёбони Неъмат Қаробоев, 36 (маҳаллаи Равшангарон) бо баромади мустақим ба шоҳроҳҳои асосии шаҳр ҷойгир аст.",
+faq_q2:"Нарх барои як метри мураббаъ ва шартҳои нася чӣ гунаанд?",
+faq_a2:"Арзиши хонаҳо аз сохтмончӣ ҶДММ «Муосирсоз» — $1 000 барои 1 м². Насяи бефоиз бевосита аз сохтмончӣ ба муҳлати аз 6 то 24 моҳ бо пардохти аввалияи 50% амал мекунад. Ҳангоми пардохти 100% тахфифи 10% дода мешавад.",
+faq_q3:"Кадом нақшаҳои хонаҳо дар маҷмаа мавҷуданд?",
+faq_a3:"Дар 4 бурҷи 20–22 ошёна хонаҳои 1-, 2-, 3- ва 5-ҳуҷрагӣ бо масоҳати аз 49 то 230 м² бо эркерҳои панорамӣ ва пентхаусҳо бо айвонҳои кушод пешниҳод мешаванд.",
+faq_q4:"Афзалиятҳои асосии муҳандисии маҷмаа кадомҳоянд?",
+faq_a4:"Панелҳои офтобӣ дар боми ҳар 4 бурҷ, генераторҳои эҳтиётӣ барои кори бетанаффуси лифтҳо ва обтаъминкунӣ, каркаси монолитӣ бо тобоварӣ ба заминҷунбии 9 балл, ҳавлии пӯшидаи бе мошин ва таваққуфгоҳи дусатҳаи зеризаминӣ."
 };
 /* runtime strings not present in markup */
 var RT={
@@ -1670,6 +1721,8 @@ var lang='ru';
     phs.forEach(function(el){var k=el.getAttribute('data-i18n-ph');el.placeholder=(lang==='tg'&&TG[k])?TG[k]:el._ru});
     document.title=lang==='tg'?TG.title:ruTitle;
     document.documentElement.lang=lang==='tg'?'tg':'ru';
+    var can=document.querySelector('link[rel="canonical"]');
+    if(can)can.href='https://www.inshootshahr.tj/'+(lang==='tg'&&/[?&]lang=(tg|tj)/.test(location.search)?'?lang=tg':'');
     document.querySelectorAll('[data-lang]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===lang);b.setAttribute('aria-pressed',b.classList.contains('on'))});
     document.getElementById('waLink').href=WA+encodeURIComponent(RT[lang].wa_default);
     var stWa=document.getElementById('spStubWa');if(stWa)stWa.href=WA+encodeURIComponent(RT[lang].wa_khujand);
