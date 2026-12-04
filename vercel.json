@@ -1,7 +1,32 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "inshootshahr\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.inshootshahr.tj/:path*",
+      "statusCode": 301
+    }
+  ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
     {
       "source": "/(.*)\\.(jpg|jpeg|png|webp|gif|svg|mp4)",
       "headers": [
