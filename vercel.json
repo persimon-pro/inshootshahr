@@ -3,14 +3,25 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "inshootshahr\\.vercel\\.app"
         }
       ],
-      "destination": "https://www.inshootshahr.tj/:path*",
+      "destination": "https://www.inshootshahr.tj/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "inshootshahr\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.inshootshahr.tj/:path+",
       "statusCode": 301
     }
   ],
