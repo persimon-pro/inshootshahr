@@ -731,6 +731,9 @@ form small{color:var(--mute);font-size:.72rem}
 
 footer{border-top:1px solid var(--line);padding:2.4rem var(--pad);display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--mute);letter-spacing:.04em}
 footer a{color:var(--cream);border-bottom:1px solid var(--line)}
+.ft-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:.75rem 1.4rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ft-links a{color:var(--mute);border-bottom-color:transparent;transition:color .25s}
+.ft-links a:hover{color:var(--sand)}
 .fab{position:fixed;right:1.4rem;bottom:1.4rem;z-index:40;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--sand);color:var(--ink);display:grid;place-items:center;transition:transform .5s var(--ease)}
 .fab:hover{transform:scale(1.1)}
 .fab svg{width:1.5rem;height:1.5rem}
@@ -1658,6 +1661,12 @@ dialog.plans::backdrop{background:var(--ink)}
 <footer>
   <span data-i18n="ft_copy">© 2010–2026 ООО «Муосирсоз». Все права защищены.</span>
   <span><span data-i18n="ft_dev">Разработка сайта —</span> <a href="https://loft.tj/" target="_blank" rel="noopener">Loft Creative House</a></span>
+  <nav class="ft-links" aria-label="Разделы сайта">
+    <a href="/kupit-kvartiru-dushanbe" data-i18n="ft_l1">Квартиры в Душанбе</a>
+    <a href="/rassrochka" data-i18n="ft_l2">Рассрочка 0%</a>
+    <a href="/penthouses" data-i18n="ft_l3">Пентхаусы с террасами</a>
+    <a href="https://khujand.inshootshahr.tj/" data-i18n="ft_l4">Проект в Худжанде →</a>
+  </nav>
 </footer>
 
 <a class="fab" href="https://wa.me/992988657000" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -1738,7 +1747,9 @@ ct_hours:"Реҷаи корӣ",ct_hours_v:"Дш — Шб, 09:00 — 19:00",ct_wa
 fm_h:"Гирифтани машварат",fm_name:"Номи шумо",fm_name_ph:"Масалан, Рустам",fm_phone:"Телефон / WhatsApp",fm_obj:"Мавзӯъ",
 o1:"Машварати умумӣ",o2:"Блокҳои А ва Г",o3:"Блокҳои Б ва В",o4:"Пентхаус",o5:"Ҷойи мошин",
 fm_send:"Фиристодан ба WhatsApp",fm_consent:"Бо пахши тугма шумо ба коркарди маълумоти шахсӣ розигӣ медиҳед.",
-ft_copy:"© 2010–2026 ҶДММ «Муосирсоз». Ҳамаи ҳуқуқҳо ҳифз шудаанд.",ft_dev:"Таҳияи сайт —",toast:"WhatsApp кушода мешавад…",
+ft_copy:"© 2010–2026 ҶДММ «Муосирсоз». Ҳамаи ҳуқуқҳо ҳифз шудаанд.",ft_dev:"Таҳияи сайт —",
+ft_l1:"Хонаҳо дар Душанбе",ft_l2:"Насяи 0%",ft_l3:"Пентхаусҳо бо айвон",ft_l4:"Лоиҳа дар Хуҷанд →",
+toast:"WhatsApp кушода мешавад…",
 city_cur:"Душанбе",city_change:"Шаҳр: Душанбе (иваз кардан)",
 sp_kicker:"Интихоби шаҳр",sp_title:"Меъмории <span class=\"serif\">насли нав</span>",
 sp_du_name:"Душанбе",sp_kh_name:"Хуҷанд",
